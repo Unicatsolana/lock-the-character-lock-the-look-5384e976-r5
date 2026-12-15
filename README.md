@@ -1,5 +1,9 @@
 # Lock the Character, Lock the Look
 
+[![make.fun · u-jackxyz72-lock-the-character-lock-the-look-5384e976](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976.svg)](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-lock-the-character-lock-the-look-5384e976)
+[![rank](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976/Unicatsolana/lock-the-character-lock-the-look-5384e976-r5/rank.svg)](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-lock-the-character-lock-the-look-5384e976)
+[![reward](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976/Unicatsolana/lock-the-character-lock-the-look-5384e976-r5/reward.svg)](https://make.fun/bounty/u-jackxyz72-lock-the-character-lock-the-look-5384e976?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-lock-the-character-lock-the-look-5384e976)
+
 [![GitHub repo](https://img.shields.io/badge/GitHub-Unicatsolana%2Flock--the--character--lock--the--look--5384e976--r5-black)](https://github.com/Unicatsolana/lock-the-character-lock-the-look-5384e976-r5)
 [![Make.fun referral](https://img.shields.io/badge/Make.fun-referral%20e576rhpe-blue)](https://make.fun/?ref=e576rhpe)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
